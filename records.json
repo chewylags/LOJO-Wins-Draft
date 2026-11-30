@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T23:00:08.536Z",
+  "updated": "2026-11-30T04:07:10.261Z",
   "source": "https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?region=us&lang=en&contentorigin=espn&type=0&level=1",
   "teams": 32,
   "played": 32,
   "records": {
     "ARI": {
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0
     },
     "ATL": {
@@ -86,7 +86,7 @@
     },
     "LAC": {
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0
     },
     "LAR": {
@@ -110,7 +110,7 @@
       "t": 0
     },
     "NE": {
-      "w": 5,
+      "w": 6,
       "l": 5,
       "t": 0
     },
@@ -141,11 +141,11 @@
     },
     "SEA": {
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0
     },
     "SF": {
-      "w": 9,
+      "w": 10,
       "l": 1,
       "t": 0
     },
@@ -160,7 +160,7 @@
       "t": 0
     },
     "WSH": {
-      "w": 4,
+      "w": 5,
       "l": 5,
       "t": 1
     }
