@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:26:24.405Z",
+  "updated": "2026-12-08T10:09:04.129Z",
   "source": "https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?region=us&lang=en&contentorigin=espn&type=0&level=1",
   "teams": 32,
   "played": 32,
@@ -46,7 +46,7 @@
     },
     "DAL": {
       "w": 5,
-      "l": 7,
+      "l": 8,
       "t": 0
     },
     "DEN": {
@@ -140,7 +140,7 @@
       "t": 0
     },
     "SEA": {
-      "w": 6,
+      "w": 7,
       "l": 5,
       "t": 0
     },
