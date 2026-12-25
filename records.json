@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:51:50.230Z",
+  "updated": "2026-12-25T05:02:42.065Z",
   "source": "https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?region=us&lang=en&contentorigin=espn&type=0&level=1",
   "teams": 32,
   "played": 32,
@@ -65,7 +65,7 @@
       "t": 0
     },
     "HOU": {
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0
     },
@@ -131,7 +131,7 @@
     },
     "PHI": {
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0
     },
     "PIT": {
