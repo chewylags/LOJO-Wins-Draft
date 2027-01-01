@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:16:28.141Z",
+  "updated": "2027-01-01T05:51:03.755Z",
   "source": "https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?region=us&lang=en&contentorigin=espn&type=0&level=1",
   "teams": 32,
   "played": 32,
@@ -16,7 +16,7 @@
     },
     "BAL": {
       "w": 5,
-      "l": 9,
+      "l": 10,
       "t": 1
     },
     "BUF": {
@@ -35,7 +35,7 @@
       "t": 0
     },
     "CIN": {
-      "w": 10,
+      "w": 11,
       "l": 5,
       "t": 0
     },
